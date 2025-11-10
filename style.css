@@ -1,0 +1,451 @@
+/* --- Global Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fffefb;
+  color: #2d2d2d;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* --- Header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header i {
+  font-size: 20px;
+  cursor: pointer;
+  margin: 0 10px;
+}
+
+#navbar ul {
+  display: flex;
+  gap: 25px;
+}
+
+#navbar a {
+  font-weight: 500;
+  color: #333;
+  transition: 0.3s;
+}
+
+#navbar a:hover {
+  color: #3a6b35;
+}
+
+/* --- Hero Section --- */
+#herosection {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 80px;
+  background-color: #fafaf6;
+  gap: 40px;
+}
+
+#herosection img {
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#herosection h5 {
+  font-size: 18px;
+  color: #3a6b35;
+  margin-bottom: 15px;
+}
+
+#herosection h3 {
+  font-weight: 400;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+#herosection button {
+  background-color: #3a6b35;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#herosection button:hover {
+  background-color: #2d522a;
+}
+
+/* --- Program Section --- */
+#program {
+  text-align: center;
+  padding: 60px 80px;
+  background-color: #fff;
+}
+
+#program h5 {
+  font-size: 20px;
+  color: #3a6b35;
+  margin-bottom: 30px;
+}
+
+#uniqp img {
+  height: 50px;
+  margin: 15px;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+#uniqp img:hover {
+  opacity: 1;
+}
+
+.program_child {
+  display: inline-block;
+  width: 45%;
+  vertical-align: middle;
+  margin: 30px 15px;
+  text-align: left;
+}
+
+.program_child img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.program_child h5 {
+  color: #3a6b35;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.program_child h3 {
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.program_child button {
+  background-color: #3a6b35;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+}
+
+/* --- Core Section (New Arrivals) --- */
+#core {
+  text-align: center;
+  padding: 60px 80px;
+  background-color: #fafaf6;
+}
+
+#core h1 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.core_child {
+  display: inline-block;
+  margin: 20px;
+}
+
+.core_child_parent {
+  position: relative;
+  width: 250px;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.core_child_parent img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.core_child_parent:hover img {
+  transform: scale(1.1);
+}
+
+.core_child_parent_txt {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.core_child_parent_txt button {
+  background-color: #3a6b35;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* --- Classes Section --- */
+#classes {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+#classes h2 {
+  color: #3a6b35;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.Classes_child {
+  display: inline-block;
+  margin: 20px;
+  position: relative;
+}
+
+.Classes_child img {
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.Classes_child img:hover {
+  transform: scale(1.05);
+}
+
+.Classes_child button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #3a6b35;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* --- Shop Section --- */
+#shop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 60px 80px;
+  background-color: #fff;
+}
+
+.shop_child {
+  flex: 1;
+  padding: 20px;
+}
+
+.shop_child img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.shop_child h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.shop_child button {
+  background-color: #3a6b35;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+.shop_parent {
+  text-align: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* --- Introducing Section --- */
+#introducing {
+  text-align: center;
+  padding: 60px 80px;
+  background-color: #fafaf6;
+}
+
+.Grounded img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* --- Cafe Section --- */
+#cafe {
+  padding: 60px 80px;
+  background-color: #fff;
+}
+
+.cafe_parent_text {
+  margin-bottom: 40px;
+}
+
+.cafe_parent_text p {
+  margin-bottom: 20px;
+}
+
+.cafe_parent_text button {
+  background-color: #3a6b35;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+}
+
+.cafe_parent_img {
+  margin-bottom: 40px;
+}
+
+.cafe_parent_img img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* --- Hike Section --- */
+#hike {
+  text-align: center;
+  background-color: #fafaf6;
+  padding: 60px 80px;
+}
+
+.hikeimage {
+  position: relative;
+}
+
+.hikeimage img {
+  width: 100%;
+  border-radius: 12px;
+  opacity: 0.9;
+}
+
+.hiketxt {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+  color: white;
+  text-align: center;
+  max-width: 600px;
+}
+
+.hiketxt h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hiketxt h4 {
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.hiketxt button {
+  background-color: #3a6b35;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #2d2d2d;
+  color: #eaeaea;
+  padding: 60px 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+footer ul li:first-child {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+footer ul li {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+footer ul li:hover {
+  text-decoration: underline;
+}
+
+footer .exclusive {
+  max-width: 400px;
+}
+
+footer i {
+  font-size: 22px;
+  margin: 10px;
+  cursor: pointer;
+  color: #eaeaea;
+}
+
+footer i:hover {
+  color: #3a6b35;
+}
+
+footer h5 {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  #herosection, #program, #core, #shop, #cafe, #hike {
+    padding: 40px 20px;
+  }
+
+  #herosection {
+    flex-direction: column;
+  }
+
+  .program_child {
+    width: 100%;
+  }
+
+  .core_child {
+    display: block;
+    margin: 20px auto;
+  }
+
+  #shop {
+    flex-direction: column;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
